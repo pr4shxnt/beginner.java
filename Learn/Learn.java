@@ -32,5 +32,7 @@ public class Learn{
 
         String name = sc.nextLine();
         System.out.println(name);
+
+        sc.close();
     }
 }
